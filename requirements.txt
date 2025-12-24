@@ -1,0 +1,6 @@
+streamlit
+pandas
+akshare
+pytdx
+plotly
+numpy
